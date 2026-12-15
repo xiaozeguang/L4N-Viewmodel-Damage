@@ -1,0 +1,8 @@
+obj/
+.vs/
+*.dll
+*.exe
+*.pdb
+*.log
+*.vpk
+*.zip
